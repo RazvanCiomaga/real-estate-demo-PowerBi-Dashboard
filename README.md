@@ -45,9 +45,9 @@ Period Label =
 "Analysis Interval: " & 
 FORMAT(MIN(FactTransactions[Transaction_Date]), "dd.MM.yyyy") & 
 " - " & 
-FORMAT(MAX(FactTransactions[Transaction_Date]), "dd.MM.yyyy")
+FORMAT(MAX(FactTransactions[Transaction_Date]), "dd.MM.yyyy") ```
 
-Dashboard Structure & Features
+## Dashboard Structure & Features
 The user interface implements a cohesive visual language with structured grid layouts and clear typographic hierarchy using tailored gray palettes (#F3F4F6 canvas with #E5E7EB header accents).
 
 Page 1: Sales Overview (Executive Summary)
@@ -81,14 +81,14 @@ Productivity Metrics: Ranks individual agent output against revenue metrics to a
 
 ![alt text](image-2.png)
 
-Core Insights Discovered
+## Core Insights Discovered
 - Geographic Performance: The Copou sector represents the primary growth engine, delivering approximately 40% of corporate volume driven by premium apartment listings.
 
 - Operational Value: While Junior agents process a higher quantity of individual entry-level contracts (Studios), Senior agents generate the majority of net profit due to their management of higher-tier commercial and house listings.
 
 - Seasonality: Historical trends display consistent transaction volume spikes during spring and early autumn quarters.
 
-How to Interact with the Project
+## How to Interact with the Project
 - Clone this repository to your local machine.
 
 - Open the .pbix file using Power BI Desktop.
