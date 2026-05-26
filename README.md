@@ -45,7 +45,8 @@ Period Label =
 "Analysis Interval: " & 
 FORMAT(MIN(FactTransactions[Transaction_Date]), "dd.MM.yyyy") & 
 " - " & 
-FORMAT(MAX(FactTransactions[Transaction_Date]), "dd.MM.yyyy") ```
+FORMAT(MAX(FactTransactions[Transaction_Date]), "dd.MM.yyyy")
+```
 
 ## Dashboard Structure & Features
 The user interface implements a cohesive visual language with structured grid layouts and clear typographic hierarchy using tailored gray palettes (#F3F4F6 canvas with #E5E7EB header accents).
@@ -69,15 +70,6 @@ Page 2: Agent Performance
 - Donut Visualizations: Illustrates the share of net profit generated across experience tiers (Junior, Medior, Senior).
 
 - Productivity Metrics: Ranks individual agent output against revenue metrics to assess corporate training return on investment.
-
-Page 3: Financial Analysis
-- Financial Breakdown Cards: Focuses on the split between payouts to agents and remaining net agency profits.
-
-- Interactive Sidebar Navigation: Built with embedded page navigators for fluid transition across analytical views.
-
-- Donut Visualizations: Illustrates the share of net profit generated across experience tiers (Junior, Medior, Senior).
-
-Productivity Metrics: Ranks individual agent output against revenue metrics to assess corporate training return on investment.
 
 ![alt text](image-2.png)
 
